@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-29T19:58:36.617Z",
+  "coverageStart": "2026-11-28T19:58:36.617Z",
+  "coverageEnd": "2026-11-29T19:58:36.617Z",
+  "mode": "excerpt",
+  "notice": "AI 服务暂不可用或输出未通过校验，当前展示原文标题与来源摘录。",
+  "sourceStatus": [
+    {
+      "id": "bbc-world",
+      "name": "BBC News · 国际",
+      "state": "ok",
+      "count": 14
+    },
+    {
+      "id": "bbc-business",
+      "name": "BBC News · 财经",
+      "state": "ok",
+      "count": 6
+    },
+    {
+      "id": "fed",
+      "name": "美联储公告",
+      "state": "ok",
+      "count": 0
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face 博客（含社区）",
+      "state": "ok",
+      "count": 0
+    },
+    {
+      "id": "cns-world",
+      "name": "中新网 · 国际",
+      "state": "disabled",
+      "note": "Official RSS endpoint verified: HTTP 200, valid RSS, 30 items on 2026-10-14. Disabled pending written authorization for public excerpts."
+    },
+    {
+      "id": "cns-finance",
+      "name": "中新网 · 财经",
+      "state": "disabled",
+      "note": "Official RSS endpoint verified: HTTP 200, valid RSS, 30 items on 2026-10-14. Disabled pending written authorization for public excerpts."
+    }
+  ],
+  "items": [
+    {
+      "id": "aa40604eb349e04d668a",
+      "category": "finance",
+      "title": "Why solo dining is a rising self-care trend",
+      "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+      "publishedAt": "2026-11-29T14:37:52.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo"
+        }
+      ]
+    },
+    {
+      "id": "d62517c90426b8fe31bf",
+      "category": "politics",
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+      "publishedAt": "2026-11-29T17:36:28.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo"
+        }
+      ]
+    },
+    {
+      "id": "0c6353675b4dbbaf1724",
+      "category": "finance",
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+      "publishedAt": "2026-11-29T08:54:20.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo"
+        }
+      ]
+    },
+    {
+      "id": "83ca4dc2c38660d41981",
+      "category": "politics",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "publishedAt": "2026-11-29T14:47:03.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo"
+        }
+      ]
+    },
+    {
+      "id": "529394140c83fb224e26",
+      "category": "finance",
+      "title": "Independent shops pin hopes on Christmas events",
+      "summary": "Some traders in uphill Lincoln expect people to shop closer to Christmas due to financial pressures.",
+      "publishedAt": "2026-11-29T07:36:49.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o"
+        }
+      ]
+    },
+    {
+      "id": "563e95bc2867be5f8971",
+      "category": "politics",
+      "title": "Switzerland votes to ease strict arms export rules",
+      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "publishedAt": "2026-11-29T14:09:46.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo"
+        }
+      ]
+    },
+    {
+      "id": "f114462612f5e87a330f",
+      "category": "finance",
+      "title": "How to cut the cost of Christmas, from dinners to days out",
+      "summary": "Three content creators from the West Midlands who post about budgeting online share their top tips.",
+      "publishedAt": "2026-11-29T07:08:06.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo"
+        }
+      ]
+    },
+    {
+      "id": "2ce1fee0ba441efdd1b7",
+      "category": "politics",
+      "title": "The Beach Boys co-founder Mike Love dies aged 85",
+      "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+      "publishedAt": "2026-11-29T10:50:34.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo"
+        }
+      ]
+    },
+    {
+      "id": "628edf74da3255b85c6f",
+      "category": "finance",
+      "title": "What do people think of Translink's off-peak discount ending?",
+      "summary": "There will no longer be a 25% discount on fares after 09:30 due to financial pressures, Translink says.",
+      "publishedAt": "2026-11-29T06:50:21.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo"
+        }
+      ]
+    },
+    {
+      "id": "13380afeb5e3c85336f0",
+      "category": "politics",
+      "title": "Why Spain's election is so important",
+      "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+      "publishedAt": "2026-11-29T08:41:47.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no"
+        }
+      ]
+    },
+    {
+      "id": "b4570a4658f2f949aac7",
+      "category": "politics",
+      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+      "summary": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
+      "publishedAt": "2026-11-29T05:44:25.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o"
+        }
+      ]
+    },
+    {
+      "id": "d4ab2da257ed61c8fac5",
+      "category": "politics",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+      "publishedAt": "2026-11-29T02:28:05.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo"
+        }
+      ]
+    },
+    {
+      "id": "7ea881c678ec23a5d159",
+      "category": "politics",
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+      "publishedAt": "2026-11-29T02:17:31.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo"
+        }
+      ]
+    }
+  ]
+}
