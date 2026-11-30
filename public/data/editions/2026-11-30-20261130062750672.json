@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-30T06:27:50.672Z",
+  "coverageStart": "2026-11-29T06:27:50.672Z",
+  "coverageEnd": "2026-11-30T06:27:50.672Z",
+  "mode": "excerpt",
+  "notice": "AI 服务暂不可用或输出未通过校验，当前展示原文标题与来源摘录。",
+  "sourceStatus": [
+    {
+      "id": "bbc-world",
+      "name": "BBC News · 国际",
+      "state": "ok",
+      "count": 13
+    },
+    {
+      "id": "bbc-business",
+      "name": "BBC News · 财经",
+      "state": "ok",
+      "count": 10
+    },
+    {
+      "id": "fed",
+      "name": "美联储公告",
+      "state": "ok",
+      "count": 0
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face 博客（含社区）",
+      "state": "ok",
+      "count": 0
+    },
+    {
+      "id": "cns-world",
+      "name": "中新网 · 国际",
+      "state": "disabled",
+      "note": "Official RSS endpoint verified: HTTP 200, valid RSS, 30 items on 2026-10-14. Disabled pending written authorization for public excerpts."
+    },
+    {
+      "id": "cns-finance",
+      "name": "中新网 · 财经",
+      "state": "disabled",
+      "note": "Official RSS endpoint verified: HTTP 200, valid RSS, 30 items on 2026-10-14. Disabled pending written authorization for public excerpts."
+    }
+  ],
+  "items": [
+    {
+      "id": "9b6e93ebcf6ff3f69b85",
+      "category": "finance",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "publishedAt": "2026-11-30T06:02:15.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo"
+        }
+      ]
+    },
+    {
+      "id": "afae709844b2992e0082",
+      "category": "politics",
+      "title": "Spain's far right eyeing role in power for first time in 51 years",
+      "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "publishedAt": "2026-11-30T06:03:19.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo"
+        }
+      ]
+    },
+    {
+      "id": "eba22d7ae74aa431d0de",
+      "category": "finance",
+      "title": "Warm hub expecting more users after energy bill rise",
+      "summary": "Charity bosses say they expect user numbers to \"grow and grow\" as bills rise by 26% in January.",
+      "publishedAt": "2026-11-30T05:57:57.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro"
+        }
+      ]
+    },
+    {
+      "id": "b29c92d47515d440584f",
+      "category": "politics",
+      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+      "summary": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
+      "publishedAt": "2026-11-30T05:46:03.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do"
+        }
+      ]
+    },
+    {
+      "id": "30a45309b05c09f8ece2",
+      "category": "finance",
+      "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+      "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+      "publishedAt": "2026-11-30T04:09:56.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o"
+        }
+      ]
+    },
+    {
+      "id": "0f8bdcbe56109390a9e6",
+      "category": "politics",
+      "title": "Kim Jong Un to visit China, says state media",
+      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "publishedAt": "2026-11-30T03:37:32.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+        }
+      ]
+    },
+    {
+      "id": "44267d5cc16c42e7a0ad",
+      "category": "finance",
+      "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+      "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+      "publishedAt": "2026-11-30T00:02:13.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo"
+        }
+      ]
+    },
+    {
+      "id": "df9f160e1057b2c8b22c",
+      "category": "politics",
+      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+      "publishedAt": "2026-11-30T02:00:50.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no"
+        }
+      ]
+    },
+    {
+      "id": "fe073534971a8f522f8d",
+      "category": "finance",
+      "title": "What's a tax code? And why you should check yours",
+      "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
+      "publishedAt": "2026-11-30T00:01:31.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko"
+        }
+      ]
+    },
+    {
+      "id": "0f598f93df42a892a076",
+      "category": "politics",
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "publishedAt": "2026-11-29T23:19:35.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o"
+        }
+      ]
+    },
+    {
+      "id": "aa40604eb349e04d668a",
+      "category": "finance",
+      "title": "Why solo dining is a rising self-care trend",
+      "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+      "publishedAt": "2026-11-29T14:37:52.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo"
+        }
+      ]
+    },
+    {
+      "id": "e5cbb112c24051d187c4",
+      "category": "politics",
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "publishedAt": "2026-11-29T21:25:49.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o"
+        }
+      ]
+    },
+    {
+      "id": "0c6353675b4dbbaf1724",
+      "category": "finance",
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+      "publishedAt": "2026-11-29T08:54:20.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo"
+        }
+      ]
+    },
+    {
+      "id": "76fc04aa91e6aaa3064b",
+      "category": "politics",
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "publishedAt": "2026-11-29T21:00:57.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko"
+        }
+      ]
+    },
+    {
+      "id": "529394140c83fb224e26",
+      "category": "finance",
+      "title": "Independent shops pin hopes on Christmas events",
+      "summary": "Some traders in uphill Lincoln expect people to shop closer to Christmas due to financial pressures.",
+      "publishedAt": "2026-11-29T07:36:49.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o"
+        }
+      ]
+    },
+    {
+      "id": "d62517c90426b8fe31bf",
+      "category": "politics",
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+      "publishedAt": "2026-11-29T17:36:28.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo"
+        }
+      ]
+    }
+  ]
+}
