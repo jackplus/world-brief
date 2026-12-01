@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-01T01:11:29.356Z",
+  "coverageStart": "2026-11-30T01:11:29.356Z",
+  "coverageEnd": "2026-12-01T01:11:29.356Z",
+  "mode": "excerpt",
+  "notice": "AI 服务暂不可用或输出未通过校验，当前展示原文标题与来源摘录。",
+  "sourceStatus": [
+    {
+      "id": "bbc-world",
+      "name": "BBC News · 国际",
+      "state": "ok",
+      "count": 26
+    },
+    {
+      "id": "bbc-business",
+      "name": "BBC News · 财经",
+      "state": "ok",
+      "count": 15
+    },
+    {
+      "id": "fed",
+      "name": "美联储公告",
+      "state": "ok",
+      "count": 0
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face 博客（含社区）",
+      "state": "ok",
+      "count": 5
+    },
+    {
+      "id": "cns-world",
+      "name": "中新网 · 国际",
+      "state": "disabled",
+      "note": "Official RSS endpoint verified: HTTP 200, valid RSS, 30 items on 2026-10-14. Disabled pending written authorization for public excerpts."
+    },
+    {
+      "id": "cns-finance",
+      "name": "中新网 · 财经",
+      "state": "disabled",
+      "note": "Official RSS endpoint verified: HTTP 200, valid RSS, 30 items on 2026-10-14. Disabled pending written authorization for public excerpts."
+    }
+  ],
+  "items": [
+    {
+      "id": "1ab96ecc84fc993bfe56",
+      "category": "finance",
+      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+      "publishedAt": "2026-12-01T00:04:39.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do"
+        }
+      ]
+    },
+    {
+      "id": "0f8bdcbe56109390a9e6",
+      "category": "politics",
+      "title": "North Korea's Kim Jong Un heads to China for state visit",
+      "summary": "This would mark Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+      "publishedAt": "2026-12-01T00:16:30.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+        }
+      ]
+    },
+    {
+      "id": "10d2162787d225ebcdd5",
+      "category": "ai",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "summary": "",
+      "publishedAt": "2026-11-30T22:15:02.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "Hugging Face 博客（含社区）",
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+        }
+      ]
+    },
+    {
+      "id": "469e4f2abbdb7ce24410",
+      "category": "finance",
+      "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
+      "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
+      "publishedAt": "2026-11-30T18:40:42.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o"
+        }
+      ]
+    },
+    {
+      "id": "cdf62936942c8365de86",
+      "category": "politics",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "publishedAt": "2026-11-30T22:03:24.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo"
+        }
+      ]
+    },
+    {
+      "id": "b0781d4fb6cfd1395c8e",
+      "category": "ai",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "summary": "",
+      "publishedAt": "2026-11-30T16:17:39.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "Hugging Face 博客（含社区）",
+          "url": "https://huggingface.co/blog/allenai/olmicro"
+        }
+      ]
+    },
+    {
+      "id": "2b39456630a5b6033139",
+      "category": "finance",
+      "title": "East Midlands Railway to enter public ownership in May",
+      "summary": "The transfer comes as part of the government's programme to move passenger rail services into public ownership.",
+      "publishedAt": "2026-11-30T18:28:22.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o"
+        }
+      ]
+    },
+    {
+      "id": "a64b3275b443485799a6",
+      "category": "politics",
+      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+      "summary": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
+      "publishedAt": "2026-11-30T20:25:07.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo"
+        }
+      ]
+    },
+    {
+      "id": "d8ce1ccdf4ac4fcbf88f",
+      "category": "ai",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "summary": "",
+      "publishedAt": "2026-11-30T15:10:01.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "Hugging Face 博客（含社区）",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+        }
+      ]
+    },
+    {
+      "id": "b7f47c58fad8114732c2",
+      "category": "finance",
+      "title": "Some Scots in higher council tax bands to get £100 energy payment",
+      "summary": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
+      "publishedAt": "2026-11-30T16:04:08.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o"
+        }
+      ]
+    },
+    {
+      "id": "7653c87e715ccdeac0c8",
+      "category": "politics",
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+      "publishedAt": "2026-11-30T19:37:09.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo"
+        }
+      ]
+    },
+    {
+      "id": "08fba4038b5b168c1126",
+      "category": "ai",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "summary": "",
+      "publishedAt": "2026-11-30T13:56:10.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "Hugging Face 博客（含社区）",
+          "url": "https://huggingface.co/blog/nvidia/autofa"
+        }
+      ]
+    },
+    {
+      "id": "30a45309b05c09f8ece2",
+      "category": "finance",
+      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+      "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+      "publishedAt": "2026-11-30T15:11:54.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o"
+        }
+      ]
+    },
+    {
+      "id": "45aa574d2ebb799846ac",
+      "category": "politics",
+      "title": "What Spain's election means for Europe",
+      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+      "publishedAt": "2026-11-30T19:23:04.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o"
+        }
+      ]
+    },
+    {
+      "id": "6852b0c2f6764cdd54ca",
+      "category": "ai",
+      "title": "Edge AI in wonderland",
+      "summary": "",
+      "publishedAt": "2026-11-30T11:16:32.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "Hugging Face 博客（含社区）",
+          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
+        }
+      ]
+    },
+    {
+      "id": "95abd8a1869bac7df2ea",
+      "category": "finance",
+      "title": "Should I fix my energy bill? Four things to consider as prices soar",
+      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "publishedAt": "2026-11-30T10:13:20.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o"
+        }
+      ]
+    },
+    {
+      "id": "18973ec2f0e818c1e40d",
+      "category": "politics",
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+      "publishedAt": "2026-11-30T18:41:40.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo"
+        }
+      ]
+    },
+    {
+      "id": "fe073534971a8f522f8d",
+      "category": "finance",
+      "title": "Are you paying too much tax? Here's how to check",
+      "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
+      "publishedAt": "2026-11-30T09:33:20.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko"
+        }
+      ]
+    },
+    {
+      "id": "c8a5287e60040caa62e8",
+      "category": "politics",
+      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+      "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
+      "publishedAt": "2026-11-30T17:12:42.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo"
+        }
+      ]
+    },
+    {
+      "id": "8dca90f2408b0341fd8d",
+      "category": "finance",
+      "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
+      "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+      "publishedAt": "2026-11-30T09:30:36.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o"
+        }
+      ]
+    },
+    {
+      "id": "024eaed6243c9538530d",
+      "category": "politics",
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+      "publishedAt": "2026-11-30T15:46:43.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo"
+        }
+      ]
+    }
+  ]
+}
