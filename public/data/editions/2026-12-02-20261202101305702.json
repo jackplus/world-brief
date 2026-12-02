@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-02T10:13:05.702Z",
+  "coverageStart": "2026-12-01T10:13:05.702Z",
+  "coverageEnd": "2026-12-02T10:13:05.702Z",
+  "mode": "excerpt",
+  "notice": "AI 服务暂不可用或输出未通过校验，当前展示原文标题与来源摘录。",
+  "sourceStatus": [
+    {
+      "id": "bbc-world",
+      "name": "BBC News · 国际",
+      "state": "ok",
+      "count": 26
+    },
+    {
+      "id": "bbc-business",
+      "name": "BBC News · 财经",
+      "state": "ok",
+      "count": 18
+    },
+    {
+      "id": "fed",
+      "name": "美联储公告",
+      "state": "ok",
+      "count": 1
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face 博客（含社区）",
+      "state": "ok",
+      "count": 2
+    },
+    {
+      "id": "cns-world",
+      "name": "中新网 · 国际",
+      "state": "disabled",
+      "note": "Official RSS endpoint verified: HTTP 200, valid RSS, 30 items on 2026-10-14. Disabled pending written authorization for public excerpts."
+    },
+    {
+      "id": "cns-finance",
+      "name": "中新网 · 财经",
+      "state": "disabled",
+      "note": "Official RSS endpoint verified: HTTP 200, valid RSS, 30 items on 2026-10-14. Disabled pending written authorization for public excerpts."
+    }
+  ],
+  "items": [
+    {
+      "id": "07bce31cb6ace4ac98cd",
+      "category": "finance",
+      "title": "Britons advised to open second bank account in case of cyber attack",
+      "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+      "publishedAt": "2026-12-02T09:16:10.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o"
+        }
+      ]
+    },
+    {
+      "id": "18ceec5378de0afa9932",
+      "category": "politics",
+      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+      "publishedAt": "2026-12-02T09:37:40.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko"
+        }
+      ]
+    },
+    {
+      "id": "4429878c784dc5cc2cd1",
+      "category": "ai",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "summary": "",
+      "publishedAt": "2026-12-01T15:56:55.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "Hugging Face 博客（含社区）",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+        }
+      ]
+    },
+    {
+      "id": "b78bd58ee9c3ffec892c",
+      "category": "finance",
+      "title": "New Citizens Advice hub opens after demand",
+      "summary": "A new one-stop shop opens in Hanley, with Citizen's Advice services, a charity shop and internet café.",
+      "publishedAt": "2026-12-02T06:23:57.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/cm70293ypp48o"
+        }
+      ]
+    },
+    {
+      "id": "bd48d3de8c19f3e1470a",
+      "category": "politics",
+      "title": "Ugandan music legend Jose Chameleone dies aged 47",
+      "summary": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
+      "publishedAt": "2026-12-02T09:25:26.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo"
+        }
+      ]
+    },
+    {
+      "id": "167cc122864d48b1c744",
+      "category": "ai",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "summary": "",
+      "publishedAt": "2026-12-01T15:50:26.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "Hugging Face 博客（含社区）",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+        }
+      ]
+    },
+    {
+      "id": "0de3e0eecac00e7adc21",
+      "category": "finance",
+      "title": "Christmas toy exchange cancelled over venue woes",
+      "summary": "Organisers were left looking for a new site after they had to leave Darlington Market.",
+      "publishedAt": "2026-12-02T06:14:05.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/cq99e7rypz3no"
+        }
+      ]
+    },
+    {
+      "id": "f54d180de067e4cfaa7e",
+      "category": "politics",
+      "title": "Chinese cuisine gains Unesco cultural heritage status",
+      "summary": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.",
+      "publishedAt": "2026-12-02T08:23:26.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko"
+        }
+      ]
+    },
+    {
+      "id": "07b846e42a17b6557096",
+      "category": "finance",
+      "title": "'Soaring cost has forced us to stop selling fuel'",
+      "summary": "Garage owners in East Taphouse say they can no longer cover their running costs.",
+      "publishedAt": "2026-12-02T06:11:33.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/c3ewv5n0r9n5o"
+        }
+      ]
+    },
+    {
+      "id": "3f75ec0869b45006662e",
+      "category": "politics",
+      "title": "'Like Hogwarts' - why rising female tennis stars are off to US colleges",
+      "summary": "BBC Sport explores why a rising number of British women are heading to the US to play tennis in the college system.",
+      "publishedAt": "2026-12-02T07:25:46.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/cq2e8x9mlyrro"
+        }
+      ]
+    },
+    {
+      "id": "04288cb762bcf7b37169",
+      "category": "finance",
+      "title": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
+      "summary": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
+      "publishedAt": "2026-12-02T05:55:50.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo"
+        }
+      ]
+    },
+    {
+      "id": "e1e2bf9dfa1db6d609ec",
+      "category": "politics",
+      "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
+      "summary": "The man said he targeted the woman so that he would receive the death penalty.",
+      "publishedAt": "2026-12-02T07:19:41.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo"
+        }
+      ]
+    },
+    {
+      "id": "237c7a6011e9c7040cc8",
+      "category": "finance",
+      "title": "Warren Buffett: Not your average billionaire",
+      "summary": "The US magnate and philanthropist died aged 96 after a decades-long investing and business career that made him one of the wealthiest people on the planet.",
+      "publishedAt": "2026-12-02T05:40:18.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o"
+        }
+      ]
+    },
+    {
+      "id": "7d8339d9cd2de292afa2",
+      "category": "politics",
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+      "publishedAt": "2026-12-02T05:04:02.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo"
+        }
+      ]
+    },
+    {
+      "id": "8ba57f2fcc5ac9f121e2",
+      "category": "finance",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+      "publishedAt": "2026-12-02T04:40:45.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o"
+        }
+      ]
+    },
+    {
+      "id": "5216b91cef10ba5530e6",
+      "category": "politics",
+      "title": "Watch: How Warren Buffett became a billionaire through investing",
+      "summary": "US businessman and philanthropist Warren Buffett has died aged 96, here's how he made his fortune through investing.",
+      "publishedAt": "2026-12-02T04:49:26.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o"
+        }
+      ]
+    },
+    {
+      "id": "a8b23665e513608fad3f",
+      "category": "finance",
+      "title": "Could hackers take control of your car?",
+      "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+      "publishedAt": "2026-12-02T00:49:42.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 财经",
+          "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o"
+        }
+      ]
+    },
+    {
+      "id": "3a13eff2e7d48aee159f",
+      "category": "politics",
+      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+      "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
+      "publishedAt": "2026-12-02T04:45:43.000Z",
+      "mode": "excerpt",
+      "sources": [
+        {
+          "name": "BBC News · 国际",
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno"
+        }
+      ]
+    }
+  ]
+}
